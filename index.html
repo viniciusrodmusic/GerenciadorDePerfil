@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciador de Perfil</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* CSS */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --lighter: hsl(0 0% 100%);
+      --light: hsl(0 0% 95%);
+      --blue: hsl(230, 50%, 70%);
+      --second-blue: hsl(230, 50%, 60%);
+      --darker: hsl(0 0% 5%);
+      --dark: hsl(0 0% 10%);
+
+    }
+
+    body {
+      /* A página terá no mínimo a altura da tela inteira - vh: viewport height */
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--light);
+
+    }
+
+    header {
+      background-color: var(--blue);
+      text-align: center;
+      padding: 30px;
+
+
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 80px;
+      /* Altura mínima: 80% do tamanho da tela  */
+      min-height: 80vh; 
+    }
+
+    input {
+      margin: 10px auto;
+      padding: 10px;
+      width: 400px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+      background-color: var(--light);
+    }
+
+    input:focus {
+      outline: 2px solid var(--blue);
+    }
+
+    #container {
+      box-shadow: -5px 5px 20px 0px rgba(0, 0, 0, 0.2);
+      align-items: center;
+      outline: 1px solid var(--blue);
+      background-color: var(--lighter);
+      border-radius: 15px;
+      padding: 50px;
+      font-weight: bolder;
+      text-align: center;
+      width: 500px;
+      height: 280px;
+
+
+    }
+
+    button {
+      background-color: var(--blue);
+      border-radius: 5px;
+      border: none;
+      padding: 10px 20px;
+      margin: 20px auto 0 auto;
+      cursor: pointer;
+      display: block;
+      transition: 0.2s;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: var(--second-blue);
+    }
+
+    label {
+      font-size: 30px;
+    }
+  </style>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+    
+  </video>
+  <header>
+    <h1>Gerenciador de Perfil</h1>
+  </header>
+
+  <main>
+    <section id="container">
+      <label for="login-input">Digite o nome do usuário</label>
+      <input id="login-input" type="text" placeholder="Ex.: admin">
+      <button id="login-btn">Entrar</button>
+    </section>
+  </main>
+
+</body>
+
+</html>
