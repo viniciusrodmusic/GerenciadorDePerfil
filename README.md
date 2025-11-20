@@ -1,6 +1,6 @@
 # Gerenciador de Perfil
 
-Aplicação web simples que simula um fluxo de login e gerenciamento de perfil com persistência em `localStorage`. O usuário é redirecionado para uma tela de cartão de visita onde pode editar seus dados, alternar tema, escolher cor da fonte e receber notificações visuais.
+Aplicação web simples feito em grupo que simula um fluxo de login e gerenciamento de perfil com persistência em `localStorage`. O usuário é redirecionado para uma tela de cartão de visita onde pode editar seus dados, alternar tema, escolher cor da fonte e receber notificações visuais.
 
 ![Captura da interface](pictures/print.png)
 

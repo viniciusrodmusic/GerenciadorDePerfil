@@ -60,7 +60,7 @@ function iniciarPerfil() {
         // Retirando os valores(sem as chaves) desse objeto pra popular os inputs
         const userValues = Object.values(user) // obs: estou retornando um array pra variável 'userValues' com os valores salvos
 
-        // A lista contém por exemplo ['José da Manga Rodrigues', 27...] então vou populando na ordem
+        // A lista contém por exemplo ['Admin Rodrigues', 27...] então vou populando na ordem
         nameInput.value = userValues[0];
         ageInput.value = userValues[1];
         emailInput.value = userValues[2];
